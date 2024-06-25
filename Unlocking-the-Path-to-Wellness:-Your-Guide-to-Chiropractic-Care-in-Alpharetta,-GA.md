@@ -12,4 +12,4 @@ Whether you're a busy professional, a dedicated athlete, or a parent juggling mu
 
 So if you're ready to embark on a journey towards greater health and vitality, we invite you to take the first step with us. Contact our chiropractic office in Alpharetta, GA, today to schedule your initial consultation. Together, we can unlock the door to a brighter, healthier future.
 
-Please check out our website at www.aboutwellnessonline.com or give us a call at 678-992-1920 for more.
+Please give us a call at 678-992-1920 for more.
